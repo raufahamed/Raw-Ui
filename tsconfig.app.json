@@ -7,6 +7,12 @@
     "types": ["vite/client"],
     "allowArbitraryExtensions": true,
     "skipLibCheck": true,
+    "paths": {
+      "@components/*": ["./src/components/*"],
+      "@primitives/*": ["./src/primitives/*"],
+      "@stories/*": ["./src/stories/*"],
+      "@/*": ["./src/*"]
+    },
 
     /* Bundler mode */
     "moduleResolution": "bundler",

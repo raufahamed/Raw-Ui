@@ -1,0 +1,40 @@
+:root {
+  /* Small */
+  --button-small-min-height: 32px;
+  --button-small-padding-x: 12px;
+  --button-small-padding-y: 6px;
+
+  /* Medium */
+  --button-medium-min-height: 40px;
+  --button-medium-padding-x: 16px;
+  --button-medium-padding-y: 8px;
+
+  /* Large */
+  --button-large-min-height: 48px;
+  --button-large-padding-x: 20px;
+  --button-large-padding-y: 12px;
+
+  /* Primary-color */
+  --button-primary-bg: #4f46e5;
+  --button-primary-hover: #4338ca;
+  --button-primary-text: #ffffff;
+  --button-primary-border: #4f46e5;
+
+  /* secondary-color */
+  --button-secondary-bg: #f1f5f9;
+  --button-secondary-hover: #e2e8f0;
+  --button-secondary-text: #0f172a;
+  --button-secondary-border: #e2e8f0;
+
+  /* outline-color */
+  --button-outline-bg: transparent;
+  --button-outline-hover: #eef2ff;
+  --button-outline-text: #4f46e5;
+  --button-outline-border: #4f46e5;
+
+  /* ghost-color */
+  --button-ghost-bg: transparent;
+  --button-ghost-hover: #eef2ff;
+  --button-ghost-text: #4f46e5;
+  --button-ghost-border: transparent;
+}
