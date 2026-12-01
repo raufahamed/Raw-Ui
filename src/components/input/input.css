@@ -1,0 +1,36 @@
+:root {
+  /* small */
+  --input-small-min-height: 32px;
+  --input-small-padding-x: 10px;
+  --input-small-padding-y: 4px;
+  --input-small-font-size: 12px;
+
+  /* medium */
+  --input-medium-min-height: 40px;
+  --input-medium-padding-x: 12px;
+  --input-medium-padding-y: 8px;
+  --input-medium-font-size: 14px;
+
+  /* large */
+  --input-large-min-height: 48px;
+  --input-large-padding-x: 16px;
+  --input-large-padding-y: 12px;
+  --input-large-font-size: 16px;
+
+  /* shared */
+  --input-border-radius: 6px;
+  --input-border-color: #cbd5e1;
+  --input-focus-color: #6366f1;
+  --input-text-color: #0f172a;
+  --input-placeholder-color: #94a3b8;
+  --input-disabled-bg: #f1f5f9;
+
+  /* outline-bg */
+  --input-outline-bg: #ffffff;
+
+  /* filled */
+  --input-filled-bg: #e2e8f0;
+
+  /* error */
+  --input-error-color: #dc2626;
+}
