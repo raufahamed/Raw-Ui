@@ -40,24 +40,31 @@ export const buttonStyles = tv({
         text-[var(--button-primary-text)]
         border-[var(--button-primary-border)]
         hover:bg-[var(--button-primary-hover)]
+        active:bg-[var(--button-primary-active)]
     `,
       secondary: `
         bg-[var(--button-secondary-bg)]
         text-[var(--button-secondary-text)]
         border-[var(--button-secondary-border)]
         hover:bg-[var(--button-secondary-hover)]
+        active:bg-[var(--button-secondary-active)]
+
     `,
       outline: `
         bg-[var(--button-outline-bg)]
         text-[var(--button-outline-text)]
         border-[var(--button-outline-border)]
         hover:bg-[var(--button-outline-hover)]
+        active:bg-[var(--button-outline-active)]
+
     `,
       ghost: `
         bg-[var(--button-ghost-bg)]
         text-[var(--button-ghost-text)]
         border-[var(--button-ghost-border)]
         hover:bg-[var(--button-ghost-hover)]
+        active:bg-[var(--button-ghost-active)]
+
   `,
     },
     defaultVariants: {

@@ -19,22 +19,26 @@
   --button-primary-hover: #4338ca;
   --button-primary-text: #ffffff;
   --button-primary-border: #4f46e5;
+  --button-primary-active: #3730a3;
 
   /* secondary-color */
   --button-secondary-bg: #f1f5f9;
   --button-secondary-hover: #e2e8f0;
   --button-secondary-text: #0f172a;
   --button-secondary-border: #e2e8f0;
+  --button-secondary-active: #cbd5e1;
 
   /* outline-color */
   --button-outline-bg: transparent;
   --button-outline-hover: #eef2ff;
   --button-outline-text: #4f46e5;
   --button-outline-border: #4f46e5;
+  --button-outline-active: #e0e7ff;
 
   /* ghost-color */
   --button-ghost-bg: transparent;
   --button-ghost-hover: #eef2ff;
   --button-ghost-text: #4f46e5;
   --button-ghost-border: transparent;
+  --button-ghost-active: #e0e7ff;
 }
