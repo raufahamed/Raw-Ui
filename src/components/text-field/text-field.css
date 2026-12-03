@@ -1,0 +1,17 @@
+:root {
+  /* Layout */
+  --text-field-border-radius: 6px;
+  --text-field-label-transition: 150ms ease;
+
+  /* Floating label */
+  --text-field-label-font-size: 12px;
+  --text-field-label-color: #64748b;
+  --text-field-label-focus-color: #6366f1;
+
+  /* Helper text */
+  --text-field-helper-font-size: 12px;
+  --text-field-helper-color: #64748b;
+
+  /* Error */
+  --text-field-error-color: #dc2626;
+}

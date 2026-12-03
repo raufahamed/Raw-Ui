@@ -1,0 +1,11 @@
+:root {
+  /* typography */
+  --label-font-size: 14px;
+  --label-font-weight: 500;
+  --label-line-height: 20px;
+
+  /* colors */
+  --label-text-color: #0f172a;
+  --label-disabled-color: #94a3b8;
+  --label-required-color: #dc2626;
+}
