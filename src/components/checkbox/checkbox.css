@@ -1,0 +1,51 @@
+:root {
+  /* Dimensions */
+  --checkbox-small-size: 14px;
+  --checkbox-medium-size: 16px;
+  --checkbox-large-size: 20px;
+
+  /* Icon dimensions */
+  --checkbox-small-icon-size: 10px;
+  --checkbox-medium-icon-size: 12px;
+  --checkbox-large-icon-size: 14px;
+
+  /* Border */
+  --checkbox-border-width: 1.5px;
+  --checkbox-border-radius: 4px;
+  --checkbox-border-color: #cbd5e1;
+
+  /* Background */
+  --checkbox-bg: #ffffff;
+  --checkbox-checked-bg: #4f46e5;
+  --checkbox-checked-border-color: #4f46e5;
+
+  /* Icon */
+  --checkbox-icon-color: #ffffff;
+
+  /* Focus */
+  --checkbox-focus-color: #6366f1;
+
+  /* Disabled */
+  --checkbox-disabled-bg: #f1f5f9;
+  --checkbox-disabled-border-color: #cbd5e1;
+  --checkbox-disabled-icon-color: #94a3b8;
+}
+
+/* Indeterminate state */
+.checkbox-indicator[data-indeterminate="true"] {
+  background-color: var(--checkbox-checked-bg);
+  border-color: var(--checkbox-checked-border-color);
+}
+
+/* Show check icon only when checked */
+.checkbox-root:has(input:checked):not(
+    :has(.checkbox-indicator[data-indeterminate="true"])
+  )
+  .checkbox-check-icon {
+  display: block;
+}
+
+/* Show minus icon when indeterminate */
+.checkbox-indicator[data-indeterminate="true"] .checkbox-minus-icon {
+  display: block;
+}

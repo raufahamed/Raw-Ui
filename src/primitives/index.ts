@@ -1,2 +1,4 @@
 export { UnstyledButton } from "./button/button";
 export { UnStyledInput } from "./input/input";
+export { UnstyledLabel } from "./label/label";
+export { UnstyledCheckbox } from "./checkbox/checkbox";
