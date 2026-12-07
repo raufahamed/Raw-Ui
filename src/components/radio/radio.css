@@ -1,0 +1,27 @@
+:root {
+  /* size */
+  --radio-small-size: 14px;
+  --radio-medium-size: 16px;
+  --radio-large-size: 20px;
+
+  /* border */
+  --radio-border-width: 1.5px;
+  --radio-border-color: #cbd5e1;
+  --radio-border-checked-color: #4f46e5;
+  --radio-border-radius: 50%;
+
+  /* background */
+  --radio-bg: #ffff;
+  --radio-checked-bg: #fffff;
+
+  /* indicator */
+  --radio-indicator-color: #4f46e5;
+
+  /* focus */
+  --radio-focus-color: #6366f1;
+
+  /* disabled */
+  --radio-disabled-bg: #f1f5f9;
+  --radio-disabled-border-color: #cbd5e1;
+  --radio-disabled-indicator-color: #94a3b8;
+}
