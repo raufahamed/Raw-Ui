@@ -1,0 +1,55 @@
+:root {
+  /* size */
+  --switch-small-width: 30px;
+  --switch-small-height: 16px;
+
+  --switch-medium-width: 38px;
+  --switch-medium-height: 20px;
+
+  --switch-large-width: 46px;
+  --switch-large-height: 24px;
+
+  /* thumb */
+
+  /* thumb sizes */
+  --switch-small-thumb-size: 10px;
+  --switch-medium-thumb-size: 14px;
+  --switch-large-thumb-size: 18px;
+
+  --switch-thumb-color: #ffff;
+  --switch-thumb-offset: 2px;
+  --switch-thumb-travel: 22px;
+
+  /* track colors */
+  --switch-bg: #cbd5e1;
+  --switch-checked-bg: #4f46e5;
+
+  /* border */
+  --switch-border-radius: 9999px;
+  --switch-border-width: 1px;
+
+  /* focus */
+  --switch-focus-color: #6366f1;
+
+  /* disabled */
+  --switch-disabled-bg: #e2e8f0;
+  --switch-disabled-checked-bg: #a5b4fc;
+  --switch-disabled-thumb-color: #f8fafc;
+
+  --switch-small-thumb-travel: calc(
+    var(--switch-small-width) - var(--switch-small-thumb-size) -
+      var(--switch-thumb-offset) * 2 - var(--switch-thumb-end-gap)
+  );
+
+  --switch-medium-thumb-travel: calc(
+    var(--switch-medium-width) - var(--switch-medium-thumb-size) -
+      var(--switch-thumb-offset) * 2 - var(--switch-thumb-end-gap)
+  );
+
+  --switch-large-thumb-travel: calc(
+    var(--switch-large-width) - var(--switch-large-thumb-size) -
+      var(--switch-thumb-offset) * 2 - var(--switch-thumb-end-gap)
+  );
+
+  --switch-thumb-end-gap: 2px;
+}
