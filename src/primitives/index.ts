@@ -4,3 +4,4 @@ export { UnstyledLabel } from "./label/label";
 export { UnstyledCheckbox } from "./checkbox/checkbox";
 export { UnstyledRadiobox } from "./radio/radio";
 export { UnstyledSwitch } from "./switch/switch";
+export { UnstyledAlert } from "@primitives/alert/alert";

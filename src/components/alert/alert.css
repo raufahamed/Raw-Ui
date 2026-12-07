@@ -1,0 +1,32 @@
+:root {
+  /* shared */
+  --alert-border-radius: 8px;
+  --alert-border-width: 1px;
+  --alert-padding-x: 16px;
+  --alert-padding-y: 12px;
+  --alert-gap: 12px;
+
+  /* info */
+  --alert-info-bg: #eff6ff;
+  --alert-info-border: #bfdbfe;
+  --alert-info-text: #1e3a8a;
+  --alert-info-icon: #3b82f6;
+
+  /* successs */
+  --alert-success-bg: #f0f7f1;
+  --alert-success-border: #c8dfcc;
+  --alert-success-text: #285c36;
+  --alert-success-icon: #4d9560;
+
+  /* warning */
+  --alert-warning-bg: #fffaeb;
+  --alert-warning-border: #f2dfaa;
+  --alert-warning-text: #795719;
+  --alert-warning-icon: #c18b2c;
+
+  /* error */
+  --alert-error-bg: #fdf1f1;
+  --alert-error-border: #edcaca;
+  --alert-error-text: #8f3434;
+  --alert-error-icon: #c45b5b;
+}
