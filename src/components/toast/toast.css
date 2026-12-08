@@ -1,0 +1,64 @@
+:root {
+  /* dimensions */
+  --toast-width: 300px;
+  --toast-min-height: 34px;
+  --toast-padding-x: 16px;
+  --toast-padding-y: 12px;
+  --toast-gap: 12px;
+
+  /* border */
+  --toast-border-radius: 8px;
+  --toast-border-width: 1px;
+
+  /* success */
+  --toast-success-bg: #f0f7f1;
+  --toast-success-border: #c8dfcc;
+  --toast-success-text: #285c36;
+  --toast-success-icon: #4d9560;
+
+  /* info */
+  --toast-info-bg: #eff6ff;
+  --toast-info-border: #bdfdfe;
+  --toast-info-text: #1e3a8a;
+  --toast-info-icon: #3b82f6;
+
+  /* warning */
+  --toast-warning-bg: #fffaeb;
+  --toast-warning-border: #f2dfaa;
+  --toast-warning-text: #795719;
+  --toast-warning-icon: #c18b2c;
+
+  /* error */
+  --toast-error-bg: #fdf1f1;
+  --toast-error-border: #edcaca;
+  --toast-error-text: #8f3434;
+  --toast-error-icon: #c45b5b;
+
+  /* typography */
+  --toast-title-font-size: 14px;
+  --toast-description-font-size: 13px;
+  --toast-font-weight: 500;
+
+  --toast-icon-size: 20px;
+
+  --toast-animation-duration: 250ms;
+  --toast-animation-easing: ease-out;
+  --toast-exit-duration: 200ms;
+}
+
+@keyframes toast-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.toast-enter {
+  animation: toast-enter var(--toast-animation-duration)
+    var(--toast-animation-easing);
+}
