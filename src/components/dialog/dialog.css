@@ -1,0 +1,24 @@
+:root {
+  /* overlay */
+  --dialog-overlay-bg: rgba(0, 0, 0, 0.5);
+
+  /* content */
+  --dialog-width: 480px;
+  --dialog-max-width: calc(100w-32px);
+  --dialog-padding: 24px;
+  --dialog-border-radius: 12px;
+  --dialog-bg: #ffffff;
+  --dialog-border-color: #e2e8f0;
+  --dialog-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+
+  /* Close button */
+  --dialog-close-size: 32px;
+  --dialog-close-icon-size: 18px;
+  --dialog-close-color: #64748b;
+  --dialog-close-hover-bg: #f1f5f9;
+  --dialog-close-hover-color: #0f172a;
+
+  /* Layering */
+  --dialog-overlay-z-index: 1000;
+  --dialog-content-z-index: 1001;
+}

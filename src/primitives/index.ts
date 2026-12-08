@@ -5,3 +5,12 @@ export { UnstyledCheckbox } from "./checkbox/checkbox";
 export { UnstyledRadiobox } from "./radio/radio";
 export { UnstyledSwitch } from "./switch/switch";
 export { UnstyledAlert } from "@primitives/alert/alert";
+
+/*  UnstyledDialog  **/
+export {
+  UnstyledDialogTrigger,
+  UnstyledDialogContent,
+  UnstyledDialogOverlay,
+  UnstyledDialogClose,
+  UnstyledDialog,
+} from "./dialog/dialog";

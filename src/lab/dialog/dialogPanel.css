@@ -1,0 +1,18 @@
+:root {
+  /* Title */
+  --dialog-panel-title-font-size: 18px;
+  --dialog-panel-title-font-weight: 600;
+  --dialog-panel-title-line-height: 26px;
+  --dialog-panel-title-color: #0f172a;
+
+  /* Description */
+  --dialog-panel-description-font-size: 14px;
+  --dialog-panel-description-line-height: 21px;
+  --dialog-panel-description-color: #64748b;
+  --dialog-panel-description-margin-top: 8px;
+
+  /* Layout */
+  --dialog-panel-body-margin-top: 20px;
+  --dialog-panel-footer-margin-top: 24px;
+  --dialog-panel-footer-gap: 12px;
+}
