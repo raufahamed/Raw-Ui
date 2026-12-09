@@ -1,0 +1,48 @@
+:root {
+  /* Sizes */
+  --spinner-size-small: 20px;
+  --spinner-size-medium: 32px;
+  --spinner-size-large: 44px;
+
+  /* Appearance */
+  --spinner-stroke-width: 4px;
+  --spinner-track-color: #e5e7eb;
+
+  /* Colors */
+  --spinner-color-primary: #1976d2;
+  --spinner-color-secondary: #9c27b0;
+
+  /* Animation */
+  --spinner-animation-duration: 1.4s;
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Determinate progress ring */
+.spinner--determinate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: conic-gradient(
+    currentColor var(--spinner-progress),
+    var(--spinner-track-color) 0
+  );
+
+  -webkit-mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - var(--spinner-stroke-width)),
+    #000 calc(100% - var(--spinner-stroke-width) + 1px)
+  );
+
+  mask: radial-gradient(
+    farthest-side,
+    transparent calc(100% - var(--spinner-stroke-width)),
+    #000 calc(100% - var(--spinner-stroke-width) + 1px)
+  );
+}
