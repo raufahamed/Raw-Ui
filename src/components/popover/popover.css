@@ -1,0 +1,22 @@
+:root {
+  --popover-min-width: 180px;
+  --popover-max-width: 320px;
+  --popover-padding: 12px;
+
+  --popover-border-color: #e2e8f0;
+  --popover-border-width: 1px;
+  --popover-border-radius: 8px;
+
+  --popover-z-index: 1000;
+  --popover-transition-duration: 150ms;
+
+  --popover-background-default: #ffffff;
+  --popover-background-slate: #f1f5f9;
+  --popover-background-gray: #f3f4f6;
+  --popover-background-blue: #eff6ff;
+  --popover-background-green: #f0fdf4;
+  --popover-background-yellow: #fefce8;
+  --popover-background-red: #fef2f2;
+  --popover-background-purple: #faf5ff;
+  --popover-background-dark: #1e293b;
+}

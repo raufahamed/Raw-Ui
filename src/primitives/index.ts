@@ -14,3 +14,8 @@ export {
   UnstyledDialogClose,
   UnstyledDialog,
 } from "./dialog/dialog";
+
+/* UnstyledPopover */
+
+export { UnstyledPopover, UnstyledPopoverTrigger } from "./popover/popover";
+export { UnstyledPopoverContent } from "./popover/popoverContent";
