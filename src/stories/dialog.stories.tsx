@@ -10,6 +10,17 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
+    docs: {
+      source: {
+        transform: (code: string) =>
+          code
+            .replace(/DialogRoot/g, "Dialog")
+            .replace(/DialogTrigger/g, "Dialog.Trigger")
+            .replace(/DialogOverlay/g, "Dialog.Overlay")
+            .replace(/DialogContent/g, "Dialog.Content")
+            .replace(/DialogClose/g, "Dialog.Close"),
+      },
+    },
   },
   argTypes: {
     open: {

@@ -28,6 +28,15 @@ const meta = {
   title: "Components/Popover",
   parameters: {
     layout: "centered",
+    docs: {
+      source: {
+        transform: (code: string) =>
+          code
+            .replace(/PopoverRoot/g, "Popover")
+            .replace(/PopoverTrigger/g, "Popover.Trigger")
+            .replace(/PopoverContent/g, "Popover.Content"),
+      },
+    },
   },
   tags: ["autodocs"],
   argTypes: {
