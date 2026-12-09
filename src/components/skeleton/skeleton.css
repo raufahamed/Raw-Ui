@@ -1,0 +1,67 @@
+:root {
+  --skeleton-background: #e5e7eb;
+  --skeleton-wave-highlight: #f3f4f6;
+
+  --skeleton-text-size: 100%;
+
+  --skeleton-circular-size: 40px;
+
+  --skeleton-rectangular-width: 100px;
+  --skeleton-rectangular-height: 120px;
+
+  --skeleton-radius-small: 4px;
+  --skeleton-radius-medium: 8px;
+
+  --skeleton-animation-duration: 1.5s;
+}
+
+/* pulse animation */
+
+@keyframes skeleton-pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* wave animation */
+
+@keyframes skeleton-wave {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* runs pulse animation */
+
+.skeleton--pulse {
+  animation: skeleton-pulse var(--skeleton-animation-duration) ease-in-out
+    infinite;
+}
+
+/* runs wave animation */
+.skeleton--wave {
+  background: linear-gradient(
+    90deg,
+    var(--skeleton-background) 25%,
+    var(--skeleton-wave-highlight) 50%,
+    var(--skeleton-background) 75%
+  );
+
+  background-size: 200% 100%;
+
+  animation: skeleton-wave var(--skeleton-animation-duration) ease-in-out
+    infinite;
+}
+
+/* reduce motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton--pulse,
+  .skeleton-wave {
+    animation: none;
+  }
+}

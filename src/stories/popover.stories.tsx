@@ -178,7 +178,7 @@ export const LongContent: Story = {
     <Popover>
       <Popover.Trigger size="large">Read more</Popover.Trigger>
       <Popover.Content background="slate">
-        <div className="max-w-[280px]">
+        <div className="max-w-70">
           <h3 className="mb-2 font-semibold">About this feature</h3>
           <p className="text-sm leading-6">
             Popovers are contextual floating elements that display additional
