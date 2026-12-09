@@ -19,3 +19,19 @@ export {
 
 export { UnstyledPopover, UnstyledPopoverTrigger } from "./popover/popover";
 export { UnstyledPopoverContent } from "./popover/popoverContent";
+
+//  unstyledAccordion
+
+export {
+  UnstyledAccordion,
+  UnstyledAccordionTrigger,
+  UnstyledAccordionItem,
+  UnstyledAccordionContent,
+} from "./accordion/accordion";
+
+export type {
+  AccordionProps as PrimitiveAccordionProps,
+  AccordionItemProps as PrimitiveAccordionItemProps,
+  AccordionTriggerProps as PrimitiveAccordionTriggerProps,
+  AccordionContentProps as PrimitiveAccordionContentProps,
+} from "@primitives/accordion/accordion.type";

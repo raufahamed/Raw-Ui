@@ -1,0 +1,26 @@
+:root {
+  --accordion-item-border-color: #e5e7eb;
+  --accordion-trigger-padding: 16px;
+  --accordion-content-padding: 16px;
+  --accordion-animation-duration: 200ms;
+}
+
+@keyframes accordion-expand {
+  from {
+    grid-template-rows: 0fr;
+  }
+
+  to {
+    grid-template-rows: 1fr;
+  }
+}
+
+@keyframes accordion-collapse {
+  from {
+    grid-template-rows: 1fr;
+  }
+
+  to {
+    grid-template-rows: 0fr;
+  }
+}
