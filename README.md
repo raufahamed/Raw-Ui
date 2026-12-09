@@ -19,7 +19,6 @@ The goal is to build components with clean APIs, flexible styling, and a consist
 - Spinner
 - Skeleton
 - Accordion
-- Tooltip
 - Tabs
 - Dropdown Menu
 
