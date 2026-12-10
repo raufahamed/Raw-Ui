@@ -1,0 +1,40 @@
+:root {
+  /* Content */
+  --dropdown-menu-min-width: 160px;
+  --dropdown-menu-max-width: 280px;
+  --dropdown-menu-padding: 4px;
+  --dropdown-menu-gap: 2px;
+
+  --dropdown-menu-background: #fafafa;
+  --dropdown-menu-border-width: 1px;
+  --dropdown-menu-border-color: #e4e4e7;
+  --dropdown-menu-border-radius: 8px;
+  --dropdown-menu-z-index: 50;
+
+  /* Item */
+  --dropdown-menu-item-padding-x: 10px;
+  --dropdown-menu-item-padding-y: 8px;
+  --dropdown-menu-item-border-radius: 6px;
+  --dropdown-menu-item-gap: 8px;
+
+  /* Typography */
+  --dropdown-menu-font-family: inherit;
+  --dropdown-menu-font-size: 14px;
+  --dropdown-menu-font-weight: 400;
+  --dropdown-menu-line-height: 20px;
+  --dropdown-menu-text-color: #27272a;
+
+  /* Item states */
+  --dropdown-menu-item-hover-background: #f0f0f0;
+  --dropdown-menu-item-active-background: #e4e4e7;
+  --dropdown-menu-item-selected-background: #e4e4e7;
+  --dropdown-menu-item-disabled-opacity: 0.5;
+
+  /* Icons */
+  --dropdown-menu-icon-size: 16px;
+  --dropdown-menu-icon-color: currentColor;
+
+  /* Separator */
+  --dropdown-menu-separator-color: #e4e4e7;
+  --dropdown-menu-separator-margin: 4px 0;
+}

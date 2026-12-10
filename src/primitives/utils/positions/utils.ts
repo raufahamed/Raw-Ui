@@ -1,9 +1,4 @@
-import type { ContentAlign, ContentSide } from "./popover.types";
-
-interface GetAvailableSpaceProps {
-  triggerRect: DOMRect;
-  contentRect: DOMRect;
-}
+import type { ContentAlign, ContentSide } from "../../popover/popover.types";
 
 interface GetAvailableSpaceProps {
   triggerRect: DOMRect;
@@ -44,7 +39,7 @@ interface GetPopoverSideProps {
   space: ReturnType<typeof getAvailableSpace>;
 }
 
-export const getPopoverSide = ({
+export const getAvailableSide = ({
   side,
   space,
 }: GetPopoverSideProps): PopoverSide => {
@@ -77,7 +72,7 @@ interface GetPopoverPositionProps {
   sideOffset: number;
 }
 
-export const getPopoverPosition = ({
+export const getContentPosition = ({
   triggerRect,
   contentRect,
   side,

@@ -5,13 +5,13 @@ import {
   useLayoutEffect,
   useState,
 } from "react";
-import type { UnstyledPopoverContentProps } from "./popover.types";
-import { usePopoverContext } from "./popover.context";
 import {
+  getAvailableSide,
   getAvailableSpace,
-  getPopoverPosition,
-  getPopoverSide,
-} from "./popoover.utils";
+  getContentPosition,
+} from "../utils/positions/utils";
+import { usePopoverContext } from "./popover.context";
+import type { UnstyledPopoverContentProps } from "./popover.types";
 
 export const UnstyledPopoverContent = forwardRef<
   HTMLDivElement,
@@ -55,12 +55,12 @@ export const UnstyledPopoverContent = forwardRef<
       contentRect,
     });
 
-    const actualSide = getPopoverSide({
+    const actualSide = getAvailableSide({
       side,
       space,
     });
 
-    const nextPosition = getPopoverPosition({
+    const nextPosition = getContentPosition({
       triggerRect,
       contentRect,
       side: actualSide,

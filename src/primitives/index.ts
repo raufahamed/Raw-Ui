@@ -35,3 +35,27 @@ export type {
   AccordionTriggerProps as PrimitiveAccordionTriggerProps,
   AccordionContentProps as PrimitiveAccordionContentProps,
 } from "@primitives/accordion/accordion.type";
+
+// UnstyledDropdownmenu
+
+export {
+  UnstyledDropdownMenuRoot,
+  UnstyledDropdownMenuTrigger,
+} from "./dropdownmenu/dropdownmenu";
+export { UnstyledDropdownMenuContent } from "./dropdownmenu/dropdownmenuContent";
+export {
+  UnStyledDropdownMenuItem,
+  UnstyledDropdownMenuCheckboxItem,
+  UnstyledDropdownMenuRadioItem,
+  UnstyledDropdownMenuIconItem,
+} from "./dropdownmenu/dropdownmenuItems";
+
+export type {
+  DropdownMenuRootProps as PrimitiveDropdownMenuRootProps,
+  DropdownMenuTriggerProps as PrimitiveDropdownMenuTriggerProps,
+  DropdownMenuContentProps as PrimitiveDropdownMenuContentProps,
+  DropdownMenuItemProps as PrimitiveDropdownMenuItemProps,
+  DropdownMenuCheckboxItemProps as PrimitiveDropdownMenuCheckboxItemProps,
+  DropdownMenuRadioItemProps as PrimitiveDropdownMenuRadioItemProps,
+  DropdownMenuIconItemProps as PrimitiveDropdownMenuIconItemProps,
+} from "./dropdownmenu/dropdownmenu.types";
