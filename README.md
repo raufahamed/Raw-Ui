@@ -8,7 +8,7 @@ The goal is to build components with clean APIs, flexible styling, and a consist
 
 Explore the components and their documentation in Storybook.
 
-- [Typography](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-typography--docs)
+- [Typography](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-typography--text-with-colors)
 - [Button](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-button--docs)
 - [Input](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-input--docs)
 - [TextField](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-textfield--docs)
@@ -22,7 +22,7 @@ Explore the components and their documentation in Storybook.
 - [Accordion](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-accordion--docs)
 - [Dropdown Menu](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-dropdown-menu--docs)
 - [Spinner](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-spinner--docs)
-- [Skeleton](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-skeleton--docs)
+- [Skeleton](https://raufahamed.github.io/Raw-Ui/?path=/story/components-skeleton--all-variants-with-wave)
 
 [View all components in Storybook](https://raufahamed.github.io/Raw-Ui/)
 
