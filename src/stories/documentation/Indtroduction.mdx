@@ -1,0 +1,120 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Introduction" />
+
+# Welcome to Raw UI
+
+A React component library built with TypeScript, designed to provide reusable, consistent, and accessible UI components.
+
+Raw UI is a personal design system project focused on understanding how UI components are designed, structured, styled, and maintained.
+
+---
+
+## Why Raw UI?
+
+Building reusable UI components is more than writing JSX and CSS.
+
+Raw UI was created to explore the engineering behind a component library:
+
+- Building reusable and composable components.
+- Separating component behavior from visual styling.
+- Creating consistent design tokens and CSS variables.
+- Providing flexible APIs through TypeScript.
+- Considering accessibility and user interactions.
+- Documenting components and their variations.
+
+## Design Philosophy
+
+Raw UI follows a few core principles:
+
+### 1. Reusability
+
+Components should be reusable across different applications without duplicating implementation logic.
+
+### 2. Composition
+
+Components should work together through simple and predictable APIs.
+
+### 3. Separation of Concerns
+
+Behavior and accessibility belong to the primitive layer, while visual appearance belongs to the styled component layer.
+
+### 4. Consistency
+
+Shared design tokens and styling conventions help maintain a consistent visual language.
+
+### 5. Simplicity
+
+Prefer straightforward implementations and APIs over unnecessary abstractions.
+
+---
+
+## Technology Stack
+
+| Technology        | Purpose                                    |
+| ----------------- | ------------------------------------------ |
+| React             | Component architecture                     |
+| TypeScript        | Type safety                                |
+| Tailwind CSS      | Styling utilities                          |
+| Tailwind Variants | Component variants and styling composition |
+| clsx              | Conditional class composition              |
+| Storybook         | Component development and documentation    |
+
+---
+
+## Available Components
+
+Raw UI currently includes 15 components.
+
+### Actions
+
+- Button
+
+### Form Components
+
+- Input
+- TextField
+- Checkbox
+- Radio
+- Switch
+
+### Feedback
+
+- Alert
+- Toast
+- Spinner
+- Skeleton
+
+### Overlays
+
+- Dialog
+- Popover
+- Dropdown Menu
+
+### Layout & Content
+
+- Accordion
+- Typography
+
+---
+
+## Component Architecture
+
+Interactive components use an unstyled primitive layer and a styled component layer.
+
+- **Primitive layer:** Handles behavior, accessibility, and native element interactions.
+- **Styled layer:** Handles visual appearance, variants, and design tokens.
+
+This separation helps keep behavior independent of visual design.
+
+Visual-only components, such as Spinner and Skeleton, don't require a separate primitive layer.
+
+---
+
+## Explore Raw UI
+
+Use the sidebar to explore individual components.
+
+Each component's documentation includes examples and available variations so you can understand how it behaves and how to use it.
+
+---

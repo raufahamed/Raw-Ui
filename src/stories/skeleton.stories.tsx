@@ -36,8 +36,8 @@ export const Default: Story = {
   args: {
     variant: "text",
     width: 300,
-    height: 34,
-    animation: "pulse",
+    height: 50,
+    animation: "wave",
   },
 };
 
