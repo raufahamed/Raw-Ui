@@ -6,6 +6,7 @@ The goal is to build components with clean APIs, flexible styling, and a consist
 
 ## Components
 
+- Typography
 - Button
 - Input
 - TextField
@@ -16,11 +17,10 @@ The goal is to build components with clean APIs, flexible styling, and a consist
 - Toast
 - Dialog
 - Popover
+- Accordion
+- Dropdown Menu
 - Spinner
 - Skeleton
-- Accordion
-- Tabs
-- Dropdown Menu
 
 ## Tech Stack
 
