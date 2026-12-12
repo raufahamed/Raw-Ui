@@ -1,8 +1,14 @@
 # Raw UI
 
-**Raw UI** is a React component library built with TypeScript, focused on reusable, accessible, and customizable UI components.
+**Raw** UI is a React component library built with TypeScript, focused on reusable, accessible, and customizable UI components.
 
 The goal is to build components with clean APIs, flexible styling, and a consistent design approach.
+
+# Installation
+
+Install Raw UI using npm:
+
+`npm install pure-raw-ui`
 
 ## Components
 
