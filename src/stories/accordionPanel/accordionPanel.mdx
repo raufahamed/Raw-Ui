@@ -1,0 +1,169 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Lab/AccordionPanel/Documentation" />
+
+# AccordionPanel
+
+`AccordionPanel` is a higher-level accordion component built on top of the Raw UI Accordion primitive.
+
+It provides a simpler API for rendering accordion items through an `items` prop, while supporting controlled and uncontrolled state, single and multiple expansion, icons, and disabled items.
+
+## Import
+
+```tsx
+import { AccordionPanel } from "pure-raw-ui/lab";
+```
+
+## Basic Usage
+
+Pass an array of items containing a unique value, title, and content.
+
+```tsx
+import { AccordionPanel } from "pure-raw-ui/lab";
+
+const items = [
+  {
+    value: "item-1",
+    title: "What is Raw UI?",
+    content: "Raw UI is a React component library built with TypeScript.",
+  },
+  {
+    value: "item-2",
+    title: "Is Raw UI customizable?",
+    content: "Yes, Raw UI components are designed with flexible styling.",
+  },
+];
+
+function Example() {
+  return <AccordionPanel items={items} />;
+}
+```
+
+## Expansion Modes
+
+### Single
+
+Allows only one item to be expanded at a time.
+
+```tsx
+<AccordionPanel type="single" items={items} />
+```
+
+### Multiple
+
+Allows multiple items to remain expanded simultaneously.
+
+```tsx
+<AccordionPanel type="multiple" items={items} />
+```
+
+## Controlled State
+
+Use `value` and `onValueChange` when the expanded items need to be controlled externally.
+
+```tsx
+import { useState } from "react";
+import { AccordionPanel } from "pure-raw-ui/lab";
+
+function Example() {
+  const [value, setValue] = useState<string[]>([]);
+
+  return (
+    <AccordionPanel
+      type="multiple"
+      items={items}
+      value={value}
+      onValueChange={setValue}
+    />
+  );
+}
+```
+
+## Uncontrolled State
+
+Use `defaultValue` to specify which items should initially be expanded without managing the state externally.
+
+```tsx
+<AccordionPanel type="multiple" defaultValue={["item-1"]} items={items} />
+```
+
+## Disabled State
+
+### Disable the entire panel
+
+```tsx
+<AccordionPanel disabled items={items} />
+```
+
+### Disable individual items
+
+Set `disabled` on an individual item to prevent it from being expanded.
+
+```tsx
+const items = [
+  {
+    value: "item-1",
+    title: "Available item",
+    content: "This item can be expanded.",
+  },
+  {
+    value: "item-2",
+    title: "Disabled item",
+    content: "This item cannot be expanded.",
+    disabled: true,
+  },
+];
+```
+
+## Custom Icons
+
+Each item supports optional `leftIcon` and `rightIcon` properties.
+
+```tsx
+const items = [
+  {
+    value: "item-1",
+    title: "Account settings",
+    content: "Manage your account settings.",
+    leftIcon: <YourLeftIcon />,
+    rightIcon: <YourRightIcon />,
+  },
+];
+```
+
+By default, the component displays a chevron icon on the right.
+
+To remove the default right icon, pass `null`:
+
+```tsx
+const items = [
+  {
+    value: "item-1",
+    title: "Account settings",
+    content: "Manage your account settings.",
+    rightIcon: null,
+  },
+];
+```
+
+## API Reference
+
+### AccordionPanel Props
+
+- `items` – Array of accordion items to render.
+- `type` – Controls the expansion behavior (`single` or `multiple`).
+- `value` – Controls the currently expanded items.
+- `defaultValue` – Sets the initially expanded items.
+- `onValueChange` – Callback invoked when the expanded items change.
+- `disabled` – Disables the entire accordion panel.
+
+### AccordionPanelItem
+
+Each item supports the following properties:
+
+- `value` – Unique identifier for the item.
+- `title` – Content displayed in the trigger.
+- `content` – Content displayed when the item is expanded.
+- `leftIcon` – Optional icon displayed before the title.
+- `rightIcon` – Optional icon displayed after the title. Can be `null`.
+- `disabled` – Prevents interaction with the individual item.

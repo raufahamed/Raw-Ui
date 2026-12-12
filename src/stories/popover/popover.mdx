@@ -1,0 +1,139 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Components/Popover/Documentation" />
+
+# Popover
+
+Popover is a component that displays contextual content in a floating panel, typically when a user interacts with a trigger.
+
+Raw UI Popover uses a compound component API, allowing you to compose the trigger and content independently.
+
+## Import
+
+```tsx
+import { Popover } from "pure-raw-ui";
+```
+
+## Basic Usage
+
+Wrap the trigger and content inside the Popover root component.
+
+```tsx
+import { Popover } from "pure-raw-ui";
+
+function Example() {
+  return (
+    <Popover>
+      <Popover.Trigger>Open Popover</Popover.Trigger>
+
+      <Popover.Content>
+        <p>This is the popover content.</p>
+      </Popover.Content>
+    </Popover>
+  );
+}
+```
+
+## Positioning
+
+Popover content can be positioned relative to its trigger using the `side` and `align` properties.
+
+### Side
+
+The `side` property controls which side of the trigger the popover appears on.
+
+Available values:
+
+- `top`
+- `bottom`
+- `left`
+- `right`
+
+```tsx
+<Popover>
+  <Popover.Trigger>Open Popover</Popover.Trigger>
+
+  <Popover.Content side="top">Positioned above the trigger.</Popover.Content>
+</Popover>
+```
+
+### Alignment
+
+The `align` property controls how the popover aligns with its trigger.
+
+Available values:
+
+- `start`
+- `center`
+- `end`
+
+```tsx
+<Popover>
+  <Popover.Trigger>Open Popover</Popover.Trigger>
+
+  <Popover.Content align="end">
+    Aligned to the end of the trigger.
+  </Popover.Content>
+</Popover>
+```
+
+### Side Offset
+
+Use `sideOffset` to control the distance between the trigger and the popover content.
+
+```tsx
+<Popover>
+  <Popover.Trigger>Open Popover</Popover.Trigger>
+
+  <Popover.Content side="bottom" sideOffset={8}>
+    Content with an 8px offset.
+  </Popover.Content>
+</Popover>
+```
+
+## Trigger Variants
+
+The Popover trigger supports the same visual variants and sizes as the Raw UI Button.
+
+### Variants
+
+- `primary`
+- `secondary`
+- `outline`
+- `ghost`
+
+```tsx
+<Popover>
+  <Popover.Trigger variant="primary">Open Popover</Popover.Trigger>
+
+  <Popover.Content>Popover content.</Popover.Content>
+</Popover>
+```
+
+### Sizes
+
+- `small`
+- `medium`
+- `large`
+
+```tsx
+<Popover>
+  <Popover.Trigger size="small">Open Popover</Popover.Trigger>
+
+  <Popover.Content>Popover content.</Popover.Content>
+</Popover>
+```
+
+## Component Structure
+
+- **Popover** – Root component that manages the popover.
+- **Popover.Trigger** – Interactive element that triggers the popover.
+- **Popover.Content** – Floating content displayed relative to the trigger.
+
+## Positioning Behavior
+
+Raw UI Popover includes:
+
+- Automatic repositioning when the window is resized.
+- Position updates when the page is scrolled.
+- Automatic flipping when the preferred side does not have enough available space.

@@ -1,0 +1,195 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Lab/DialogPanel/Documentation" />
+
+# DialogPanel
+
+DialogPanel is a pre-composed dialog component built on top of the Raw UI Dialog primitive.
+
+It provides a ready-to-use dialog structure with a trigger, title, optional description, content area, and footer. It simplifies common dialog use cases without requiring developers to compose each dialog element manually.
+
+## Import
+
+```tsx
+import { DialogPanel } from "pure-raw-ui/lab";
+```
+
+## Basic Usage
+
+Use DialogPanel to create a dialog with a trigger, title, and content.
+
+```tsx
+import { DialogPanel } from "pure-raw-ui/lab";
+
+function Example() {
+  return (
+    <DialogPanel triggerLabel="Open Dialog" title="Welcome to Raw UI">
+      This is an example of a dialog panel.
+    </DialogPanel>
+  );
+}
+```
+
+## Component Composition
+
+DialogPanel provides several predefined sections to structure dialog content.
+
+### Trigger
+
+The trigger is the interactive button used to open the dialog.
+
+It supports the same visual variants and sizes as the Raw UI Button component.
+
+**Variants**
+
+- `primary`
+- `secondary`
+- `outline`
+- `ghost`
+
+**Sizes**
+
+- `small`
+- `medium`
+- `large`
+
+```tsx
+<DialogPanel
+  triggerLabel="Open Dialog"
+  triggerVariant="outline"
+  triggerSize="medium"
+  title="Dialog Title"
+/>
+```
+
+### Title
+
+The title describes the purpose of the dialog and is displayed at the top of the content.
+
+```tsx
+<DialogPanel triggerLabel="Open Dialog" title="Account Settings" />
+```
+
+### Description
+
+The description provides additional context below the title. It is optional.
+
+```tsx
+<DialogPanel
+  triggerLabel="Open Dialog"
+  title="Account Settings"
+  description="Manage your account preferences."
+/>
+```
+
+### Body
+
+The body contains the main content of the dialog.
+
+It accepts custom React content, allowing developers to include forms, text, or other components.
+
+```tsx
+<DialogPanel triggerLabel="Open Dialog" title="Edit Profile">
+  <p>Update your profile information.</p>
+  <input placeholder="Enter your name" />
+</DialogPanel>
+```
+
+### Footer
+
+The footer is an optional section displayed at the bottom of the dialog.
+
+It accepts custom React content, making it suitable for action buttons and other controls.
+
+```tsx
+<DialogPanel
+  triggerLabel="Open Dialog"
+  title="Delete Item"
+  footer={
+    <>
+      <button>Cancel</button>
+      <button>Delete</button>
+    </>
+  }
+/>
+```
+
+## Dialog State
+
+DialogPanel supports both controlled and uncontrolled state management.
+
+### Uncontrolled
+
+Use the default open state when the component should manage its own visibility.
+
+```tsx
+<DialogPanel defaultOpen={true} triggerLabel="Open Dialog" title="Welcome">
+  Dialog content goes here.
+</DialogPanel>
+```
+
+### Controlled
+
+Use controlled state when the parent component needs to manage dialog visibility.
+
+```tsx
+import { useState } from "react";
+import { DialogPanel } from "pure-raw-ui/lab";
+
+function ControlledExample() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <DialogPanel
+      open={open}
+      onOpenChange={setOpen}
+      triggerLabel="Open Dialog"
+      title="Controlled Dialog"
+    >
+      Dialog visibility is managed by the parent component.
+    </DialogPanel>
+  );
+}
+```
+
+## Example: Confirmation Dialog
+
+DialogPanel can be used to create confirmation dialogs with custom footer actions.
+
+```tsx
+import { DialogPanel } from "pure-raw-ui/lab";
+
+function ConfirmationDialog() {
+  return (
+    <DialogPanel
+      triggerLabel="Delete Item"
+      triggerVariant="outline"
+      title="Delete item?"
+      description="Are you sure you want to delete this item? This action cannot be undone."
+      footer={
+        <>
+          <button>Cancel</button>
+          <button>Confirm</button>
+        </>
+      }
+    >
+      Please review this action before proceeding.
+    </DialogPanel>
+  );
+}
+```
+
+## Keyboard Accessibility
+
+DialogPanel inherits its keyboard accessibility behavior from the underlying Dialog component.
+
+- **Tab:** Moves focus to the next interactive element inside the dialog.
+- **Shift + Tab:** Moves focus to the previous interactive element.
+- **Escape:** Closes the dialog.
+- **Enter / Space:** Activates the focused button or interactive element.
+- When the dialog opens, focus should move inside the dialog and remain within it while open.
+- When the dialog closes, focus should return to the trigger that opened it.
+
+## API Reference
+
+### DialogPanel

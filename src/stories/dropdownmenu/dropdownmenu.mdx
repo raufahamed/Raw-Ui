@@ -1,0 +1,315 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Components/DropdownMenu/Documentation" />
+
+# Dropdown Menu
+
+Dropdown Menu provides a list of actions or options that appears when a trigger is activated. It supports regular menu items, checkbox items, radio items, icon items, and separators.
+
+## Basic Usage
+
+Import `DropdownMenu` from `pure-raw-ui` and use its compound components to create a dropdown.
+
+```tsx
+import { DropdownMenu } from "pure-raw-ui";
+
+function Example() {
+  return (
+    <DropdownMenu>
+      <DropdownMenu.Trigger>Options</DropdownMenu.Trigger>
+
+      <DropdownMenu.Content>
+        <DropdownMenu.Item onSelect={() => console.log("Edit")}>
+          Edit
+        </DropdownMenu.Item>
+
+        <DropdownMenu.Item onSelect={() => console.log("Duplicate")}>
+          Duplicate
+        </DropdownMenu.Item>
+
+        <DropdownMenu.Seperator />
+
+        <DropdownMenu.Item onSelect={() => console.log("Delete")}>
+          Delete
+        </DropdownMenu.Item>
+      </DropdownMenu.Content>
+    </DropdownMenu>
+  );
+}
+```
+
+## Component Composition
+
+Dropdown Menu is built using compound components. Each component has a specific responsibility.
+
+### DropdownMenu
+
+The root component manages the dropdown's state and provides context to its child components.
+
+```tsx
+<DropdownMenu>{/* Dropdown components */}</DropdownMenu>
+```
+
+It supports controlled and uncontrolled state through `open`, `defaultOpen`, and `onOpenChange`.
+
+The `disabled` prop disables the dropdown, while `closeOnSelect` controls whether the menu closes after an item is selected.
+
+### DropdownMenu.Trigger
+
+The trigger is the button that opens and closes the dropdown menu.
+
+```tsx
+<DropdownMenu.Trigger variant="outline" size="medium">
+  Options
+</DropdownMenu.Trigger>
+```
+
+- `variant` controls the button appearance.
+- `size` controls the button size.
+- `disabled` prevents interaction with the trigger.
+
+### DropdownMenu.Content
+
+Content acts as the container for dropdown menu items.
+
+```tsx
+<DropdownMenu.Content side="bottom" align="start">
+  <DropdownMenu.Item>Profile</DropdownMenu.Item>
+  <DropdownMenu.Item>Settings</DropdownMenu.Item>
+</DropdownMenu.Content>
+```
+
+It supports positioning options such as `side`, `align`, and `sideoffset`.
+
+### DropdownMenu.Item
+
+A regular menu item represents an individual action.
+
+```tsx
+<DropdownMenu.Item onSelect={() => console.log("Profile selected")}>
+  Profile
+</DropdownMenu.Item>
+```
+
+Use `onSelect` to handle item selection. The `disabled` prop prevents the item from being selected.
+
+### DropdownMenu.CheckboxItem
+
+Checkbox items represent options that can be independently enabled or disabled.
+
+```tsx
+const [showToolbar, setShowToolbar] = useState(true);
+
+<DropdownMenu.CheckboxItem
+  checked={showToolbar}
+  onCheckedChange={setShowToolbar}
+>
+  Show Toolbar
+</DropdownMenu.CheckboxItem>;
+```
+
+The `checked` prop controls the selected state, while `onCheckedChange` handles changes to that state.
+
+### DropdownMenu.RadioboxItem
+
+Radio items represent mutually exclusive options within a group.
+
+```tsx
+const [theme, setTheme] = useState("light");
+
+<DropdownMenu.RadioboxItem
+  name="theme"
+  value="light"
+  checked={theme === "light"}
+  onSelect={() => setTheme("light")}
+>
+  Light
+</DropdownMenu.RadioboxItem>
+
+<DropdownMenu.RadioboxItem
+  name="theme"
+  value="dark"
+  checked={theme === "dark"}
+  onSelect={() => setTheme("dark")}
+>
+  Dark
+</DropdownMenu.RadioboxItem>
+```
+
+- `name` identifies the radio group.
+- `value` identifies the option.
+- `checked` determines whether the option is selected.
+- `onSelect` handles selection.
+
+### DropdownMenu.IconItem
+
+Icon items support leading and trailing icons, along with a selectable state.
+
+```tsx
+<DropdownMenu.IconItem
+  leadingIcon={<EditIcon />}
+  trailingIcon={<ShortcutIcon />}
+  selected={false}
+  onSelectedChange={(selected) => console.log(selected)}
+>
+  Edit
+</DropdownMenu.IconItem>
+```
+
+- `leadingIcon` renders an icon before the item label.
+- `trailingIcon` renders an icon after the item label.
+- `selected` controls the selected state.
+- `onSelectedChange` handles changes to the selected state.
+
+### DropdownMenu.Seperator
+
+A separator visually divides related groups of menu items.
+
+```tsx
+<DropdownMenu.Content>
+  <DropdownMenu.Item>Profile</DropdownMenu.Item>
+  <DropdownMenu.Item>Settings</DropdownMenu.Item>
+
+  <DropdownMenu.Seperator />
+
+  <DropdownMenu.Item>Log out</DropdownMenu.Item>
+</DropdownMenu.Content>
+```
+
+## Examples
+
+### Checkbox Menu
+
+Use checkbox items when users need to toggle multiple independent options.
+
+```tsx
+function ViewOptions() {
+  const [showToolbar, setShowToolbar] = useState(true);
+  const [showSidebar, setShowSidebar] = useState(false);
+
+  return (
+    <DropdownMenu>
+      <DropdownMenu.Trigger>View Options</DropdownMenu.Trigger>
+
+      <DropdownMenu.Content>
+        <DropdownMenu.CheckboxItem
+          checked={showToolbar}
+          onCheckedChange={setShowToolbar}
+        >
+          Show Toolbar
+        </DropdownMenu.CheckboxItem>
+
+        <DropdownMenu.CheckboxItem
+          checked={showSidebar}
+          onCheckedChange={setShowSidebar}
+        >
+          Show Sidebar
+        </DropdownMenu.CheckboxItem>
+      </DropdownMenu.Content>
+    </DropdownMenu>
+  );
+}
+```
+
+### Radio Menu
+
+Use radio items when users need to select one option from a group.
+
+```tsx
+function ThemeMenu() {
+  const [theme, setTheme] = useState("light");
+
+  return (
+    <DropdownMenu>
+      <DropdownMenu.Trigger>Theme</DropdownMenu.Trigger>
+
+      <DropdownMenu.Content>
+        <DropdownMenu.RadioboxItem
+          name="theme"
+          value="light"
+          checked={theme === "light"}
+          onSelect={() => setTheme("light")}
+        >
+          Light
+        </DropdownMenu.RadioboxItem>
+
+        <DropdownMenu.RadioboxItem
+          name="theme"
+          value="dark"
+          checked={theme === "dark"}
+          onSelect={() => setTheme("dark")}
+        >
+          Dark
+        </DropdownMenu.RadioboxItem>
+      </DropdownMenu.Content>
+    </DropdownMenu>
+  );
+}
+```
+
+## Keyboard Accessibility
+
+Dropdown Menu should support keyboard interaction so users can navigate and select menu items without a mouse.
+
+- **Enter / Space:** Opens the dropdown when the trigger is focused and activates the focused menu item.
+- **Arrow Down:** Moves focus to the next menu item.
+- **Arrow Up:** Moves focus to the previous menu item.
+- **Home:** Moves focus to the first menu item.
+- **End:** Moves focus to the last menu item.
+- **Escape:** Closes the dropdown and returns focus to the trigger.
+- **Tab:** Moves focus out of the dropdown and closes the menu.
+
+Disabled items should not be selectable.
+
+## API Reference
+
+### DropdownMenu
+
+- `open`: Controls whether the dropdown is open.
+- `defaultOpen`: Sets the initial open state for an uncontrolled dropdown.
+- `onOpenChange`: Callback invoked when the open state changes.
+- `disabled`: Disables the dropdown.
+- `closeOnSelect`: Controls whether the dropdown closes after an item is selected.
+
+### DropdownMenu.Trigger
+
+- `variant`: Controls the trigger button appearance.
+- `size`: Controls the trigger button size.
+- `disabled`: Disables the trigger.
+
+### DropdownMenu.Content
+
+- `side`: Controls the side where the content appears.
+- `align`: Controls the alignment of the content.
+- `sideoffset`: Controls the distance between the trigger and the content.
+
+### DropdownMenu.Item
+
+- `onSelect`: Callback invoked when the item is selected.
+- `disabled`: Prevents the item from being selected.
+
+### DropdownMenu.CheckboxItem
+
+- `checked`: Controls the checked state.
+- `onCheckedChange`: Callback invoked when the checked state changes.
+- `disabled`: Prevents interaction with the item.
+
+### DropdownMenu.RadioboxItem
+
+- `name`: Identifies the radio group.
+- `value`: Identifies the radio option.
+- `checked`: Controls whether the option is selected.
+- `onSelect`: Callback invoked when the option is selected.
+- `disabled`: Prevents interaction with the item.
+
+### DropdownMenu.IconItem
+
+- `selected`: Controls the selected state.
+- `onSelectedChange`: Callback invoked when the selected state changes.
+- `leadingIcon`: Element rendered before the item label.
+- `trailingIcon`: Element rendered after the item label.
+- `disabled`: Prevents interaction with the item.
+
+### DropdownMenu.Seperator
+
+Inherits its props from the underlying HTML div element.

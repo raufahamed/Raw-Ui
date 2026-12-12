@@ -1,0 +1,178 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Components/Dialog/Documentation" />
+
+# Dialog
+
+Dialog is a component used to display content in a layer above the current page. It is useful for presenting focused information, forms, confirmations, and other interactions that require the user's attention.
+
+Raw UI Dialog follows a compound component API, giving developers control over the trigger, overlay, content, and close behavior.
+
+## Import
+
+```tsx
+import { Dialog } from "pure-raw-ui";
+```
+
+## Basic Usage
+
+Use `Dialog` as the root component and compose the trigger, overlay, content, and close components inside it.
+
+```tsx
+import { Dialog } from "pure-raw-ui";
+
+function Example() {
+  return (
+    <Dialog>
+      <Dialog.Trigger>Open Dialog</Dialog.Trigger>
+
+      <Dialog.Overlay />
+
+      <Dialog.Content>
+        <h2>Welcome to Raw UI</h2>
+        <p>This is an example of a dialog component.</p>
+
+        <Dialog.Close>Close</Dialog.Close>
+      </Dialog.Content>
+    </Dialog>
+  );
+}
+```
+
+## Component Composition
+
+Dialog is composed of five components.
+
+### Dialog
+
+The root component manages the dialog and provides the context for its child components.
+
+```tsx
+<Dialog>{/* Dialog components */}</Dialog>
+```
+
+### Dialog.Trigger
+
+The trigger is the button used to open the dialog.
+
+It supports the same variants and sizes as the Raw UI Button component.
+
+**Variants**
+
+- `primary`
+- `secondary`
+- `outline`
+- `ghost`
+
+**Sizes**
+
+- `small`
+- `medium`
+- `large`
+
+```tsx
+<Dialog.Trigger variant="primary" size="medium">
+  Open Dialog
+</Dialog.Trigger>
+```
+
+### Dialog.Overlay
+
+The overlay appears behind the dialog content and visually separates the dialog from the page.
+
+```tsx
+<Dialog.Overlay />
+```
+
+### Dialog.Content
+
+The content component contains the dialog's main content.
+
+```tsx
+<Dialog.Content>
+  <h2>Dialog Title</h2>
+  <p>Dialog description goes here.</p>
+</Dialog.Content>
+```
+
+### Dialog.Close
+
+The close component provides an interactive element for closing the dialog.
+
+```tsx
+<Dialog.Close>Cancel</Dialog.Close>
+```
+
+## Example: Confirmation Dialog
+
+A dialog can be used to ask users to confirm an action.
+
+```tsx
+function ConfirmationDialog() {
+  return (
+    <Dialog>
+      <Dialog.Trigger variant="outline">Delete item</Dialog.Trigger>
+
+      <Dialog.Overlay />
+
+      <Dialog.Content>
+        <h2>Delete item?</h2>
+
+        <p>
+          Are you sure you want to delete this item? This action cannot be
+          undone.
+        </p>
+
+        <div>
+          <Dialog.Close>Cancel</Dialog.Close>
+
+          <Dialog.Close>Confirm</Dialog.Close>
+        </div>
+      </Dialog.Content>
+    </Dialog>
+  );
+}
+```
+
+## Keyboard Accessibility
+
+Dialog supports keyboard interaction to make it accessible to users who navigate without a mouse.
+
+- **Tab:** Moves focus to the next interactive element inside the dialog.
+- **Shift + Tab:** Moves focus to the previous interactive element.
+- **Escape:** Closes the dialog.
+- **Enter / Space:** Activates the focused button or interactive element.
+- When the dialog opens, focus should move inside the dialog and remain within it while open.
+- When the dialog closes, focus should return to the element that opened it.
+
+## API Reference
+
+### Dialog
+
+Inherits its props from the underlying dialog primitive.
+
+### Dialog.Trigger
+
+Inherits native trigger behavior and supports:
+
+- `variant` – Button visual variant.
+- `size` – Button size.
+- `__unsafeClassName` – Custom class name override.
+
+### Dialog.Overlay
+
+Inherits its props from the underlying dialog overlay primitive.
+
+- `__unsafeClassName` – Custom class name override.
+
+### Dialog.Content
+
+Inherits its props from the underlying dialog content primitive.
+
+- `__unsafeClassName` – Custom class name override.
+
+### Dialog.Close
+
+Inherits its props from the underlying dialog close primitive.
+
+- `__unsafeClassName` – Custom class name override.

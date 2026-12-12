@@ -1,0 +1,118 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Components/Accordion/Documentation" />
+
+# Accordion
+
+An accordion is a vertically stacked set of interactive headings that reveal or hide their associated content.
+
+Raw UI Accordion supports single and multiple expansion, disabled items, and customizable icons.
+
+## Import
+
+```tsx
+import { Accordion } from "pure-raw-ui";
+```
+
+## Basic Usage
+
+Use the compound components to create an accordion.
+
+```tsx
+import { Accordion } from "pure-raw-ui";
+
+function Example() {
+  return (
+    <Accordion type="single" collapsible>
+      <Accordion.Item value="item-1">
+        <Accordion.Trigger>What is Raw UI?</Accordion.Trigger>
+
+        <Accordion.Content>
+          Raw UI is a React component library built with TypeScript.
+        </Accordion.Content>
+      </Accordion.Item>
+
+      <Accordion.Item value="item-2">
+        <Accordion.Trigger>Is it customizable?</Accordion.Trigger>
+
+        <Accordion.Content>
+          Yes! Components are designed with flexible styling.
+        </Accordion.Content>
+      </Accordion.Item>
+    </Accordion>
+  );
+}
+```
+
+## Expansion Modes
+
+### Single
+
+Only one item can be expanded at a time.
+
+```tsx
+<Accordion type="single" collapsible>
+  {/* Accordion items */}
+</Accordion>
+```
+
+The `collapsible` option allows the currently expanded item to be collapsed.
+
+### Multiple
+
+Multiple items can remain expanded simultaneously.
+
+```tsx
+<Accordion type="multiple">{/* Accordion items */}</Accordion>
+```
+
+## Disabled Items
+
+Individual accordion items can be disabled to prevent interaction.
+
+```tsx
+<Accordion type="single">
+  <Accordion.Item value="item-1">
+    <Accordion.Trigger>Available item</Accordion.Trigger>
+    <Accordion.Content>This item can be expanded.</Accordion.Content>
+  </Accordion.Item>
+
+  <Accordion.Item value="item-2" disabled>
+    <Accordion.Trigger>Disabled item</Accordion.Trigger>
+    <Accordion.Content>This item cannot be expanded.</Accordion.Content>
+  </Accordion.Item>
+</Accordion>
+```
+
+## Custom Icons
+
+Accordion triggers support customizable left and right icons.
+
+```tsx
+<Accordion.Item value="item-1">
+  <Accordion.Trigger leftIcon={<YourLeftIcon />} rightIcon={<YourRightIcon />}>
+    Accordion heading
+  </Accordion.Trigger>
+
+  <Accordion.Content>Accordion content goes here.</Accordion.Content>
+</Accordion.Item>
+```
+
+## Keyboard Accessibility
+
+The Accordion supports keyboard interaction:
+
+- **Tab** – Move focus between interactive elements.
+- **Enter** – Expand or collapse the focused item.
+- **Space** – Expand or collapse the focused item.
+
+## Component Structure
+
+- **Accordion** – Root component that manages accordion state.
+- **Accordion.Item** – Represents an individual accordion item.
+- **Accordion.Trigger** – Interactive heading that toggles the item.
+- **Accordion.Content** – Content displayed when the item is expanded.
+
+## Accessibility
+
+The Accordion is designed to support keyboard interaction and accessible state communication through appropriate ARIA attributes.
