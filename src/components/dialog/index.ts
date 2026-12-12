@@ -12,3 +12,11 @@ export const Dialog = Object.assign(DialogRoot, {
   Overlay: DialogOverlay,
   Close: DialogClose,
 });
+
+export type {
+  DialogProps,
+  DialogTriggerProps,
+  DialogOverlayProps,
+  DialogContentProps,
+  DialogCloseProps,
+} from "./dialog.type";

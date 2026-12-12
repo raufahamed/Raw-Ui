@@ -18,3 +18,14 @@ export const DropdownMenu = Object.assign(StyledDropdownMenuRoot, {
   IconItem: StyledDropdownMenuIconItem,
   Seperator: StyledDropdownMenuSeparator,
 });
+
+export type {
+  StyledDropdownMenuRootProps as DropdownMenuRootProps,
+  StyledDropdownMenuTriggerProps as DropdownMenuTriggerProps,
+  StyledDropdownMenuContentProps as DropdownMenuContentProps,
+  StyledDropdownMenuItemProps as DropdownMenuItemProps,
+  StyledDropdownMenuCheckboxItemProps as DropdownMenuCheckboxItemProps,
+  StyledDropdownMenuRadioItemProps as DropdownMenuRadioItemProps,
+  StyledDropdownMenuIconItemProps as DropdownMenuIconItemProps,
+  StyledDropdownMenuSeparatorProps as DropdownMenuSeparatorProps,
+} from "./dropdownmenu.types";

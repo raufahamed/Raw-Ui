@@ -10,3 +10,10 @@ export const Accordion = Object.assign(AccordionRoot, {
   Trigger: AccordionTrigger,
   Content: AccordionContent,
 });
+
+export type {
+  AccordionProps,
+  AccordionItemProps,
+  AccordionContentProps,
+  AccordionTriggerProps,
+} from "./accordion.type";
