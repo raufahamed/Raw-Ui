@@ -8,7 +8,9 @@ The goal is to build components with clean APIs, flexible styling, and a consist
 
 Install Raw UI using npm:
 
-`npm install pure-raw-ui`
+```bash
+npm install pure-raw-ui
+```
 
 ## Components
 
