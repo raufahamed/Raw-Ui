@@ -4,6 +4,8 @@
 
 The goal is to build components with clean APIs, flexible styling, and a consistent design approach.
 
+![Raw UI demo](docs/rawui-demo.gif)
+
 # Installation
 
 Install Raw UI using npm:
@@ -15,6 +17,10 @@ npm install pure-raw-ui
 ## Components
 
 Explore the components and their documentation in Storybook.
+
+![Raw UI components overview](docs/rawui-overview.png)
+
+![Raw UI Storybook](docs/rawui-storybook.png)
 
 - [Typography](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-typography--text-with-colors)
 - [Button](https://raufahamed.github.io/Raw-Ui/?path=/docs/components-button--docs)
